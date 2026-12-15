@@ -1,0 +1,14 @@
+kind: FradeProjectRegistration
+schemaVersion: 1
+catalogId: ec0cd883-1a31-43a2-9dc7-55476ec26f98
+operationId: e46dfe99-f0ae-41e3-819d-f0ad913165af
+projectId: 7f7aef89-2317-424e-b5c6-f12163e38aad
+projectCode: PC-00001
+name: pc-00001
+registrationStatus: CREATING
+lifecycleStatus: DRAFT
+repository:
+  provider: github
+  url: https://github.com/leonmaks/pc-00001.git
+  defaultBranch: main
+publishedVersions: []
