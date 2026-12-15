@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "source": "local-landscape",
+  "architectureVersion": "KA-v2025",
+  "baseline": {
+    "repositoryId": "a7e5faae-e98e-4123-b387-1aa2c68bd34a",
+    "publicationDigest": "d2a672f44287e9839798065c30471b2b35885bc6",
+    "dataRevision": "0d04e6b8ca1339edae6f588eaf768f9ac5edd97e6e0ef5e2c13b524d9de02731",
+    "binding": {
+      "modelId": "sberea:metamodel",
+      "modelVersion": "2025.0.0",
+      "fingerprint": "e7e439233f2b8e08d8125c50b32604f7d0ca42695b928f275b6889c10bf9b374"
+    }
+  }
+}
